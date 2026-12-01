@@ -1,0 +1,26 @@
+{
+  "permanent_preferences": [
+    "Do not create unnecessary dashboards or web applications.",
+    "The workflow must operate through Antigravity conversations.",
+    "Visual quality must resemble professional human-created content.",
+    "Avoid unrelated background visuals.",
+    "Subtitles must be small, clean, and progressive word-by-word.",
+    "Future subtitle words must not appear before being spoken.",
+    "Thumbnails must avoid a generic AI-generated appearance.",
+    "Plan A follows cinematic technical animation references.",
+    "Plan B follows cinematic block-character storytelling references.",
+    "Plan C focuses on Telugu historical storytelling.",
+    "Gaming visual standards remain pending additional references.",
+    "The user uploads final content manually.",
+    "Preserve existing working features.",
+    "Keep production practical for Windows 11 + Ryzen 7 + RTX 4060 (8 GB VRAM) + 16 GB RAM.",
+    "After every final video is successfully rendered, quality-checked, and approved, automatically remove rejected voice auditions, unnecessary preview videos, rejected visual alternatives, and disposable intermediate production files. Retain only approved deliverables, selected voice samples, essential editable project files, and reusable assets.",
+    "Every completed output/<plan>/<project>/ directory must contain exactly 5 publishing-ready files: final-video.mp4, thumbnail.png, voiceover.wav, youtube-metadata.txt, and instagram-metadata.txt. Keep all internal files inside the working project directory, and present only those 5 deliverable links in the final response.",
+    "Basic procedural geometry is not acceptable as the primary visual approach for cinematic technical explainers; use Blender/Three.js hybrid rendering with real PBR textures, HDRI lighting, detailed models, and recognizable environments.",
+    "Technical QA does not replace creative QA; compare rendered frames directly against reference contact sheets and require user approval before full production."
+  ],
+  "mandatory_voiceover_approval": true,
+  "default_subtitle_mode": "progressive_word_by_word",
+  "default_resolution": "1080x1920",
+  "default_fps": 30
+}

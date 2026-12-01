@@ -1,0 +1,34 @@
+{
+  "title": "Why Your Laptop Drops FPS After Five Minutes",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "tension",
+  "sources": [
+    "https://www.intel.com/content/www/us/en/gaming/resources/how-to-fix-thermal-throttling.html"
+  ],
+  "lines": [
+    {
+      "text": "Why does your laptop run smooth at first, then suddenly drop frames?",
+      "caps": "SMOOTH AT *FIRST | THEN *STUTTERS?"
+    },
+    {
+      "text": "Inside that thin chassis, the processor hits ninety-five degrees,",
+      "caps": "CPU HITS *95°C | INSIDE *CHASSIS"
+    },
+    {
+      "text": "and thermal throttling slashes your clock speed to save the silicon.",
+      "caps": "THERMAL *THROTTLE | SLASHES *SPEED"
+    },
+    {
+      "text": "Clearing dust from the fans and elevating the back vent",
+      "caps": "CLEAN *FANS | LIFT THE *BACK"
+    },
+    {
+      "text": "drops temperatures fast and keeps boost clocks locked in.",
+      "caps": "COOLER *TEMPS | LOCKED *BOOST"
+    }
+  ]
+}

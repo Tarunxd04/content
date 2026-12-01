@@ -1,0 +1,35 @@
+{
+  "title": "What Happens on Unsecured Public Wi-Fi",
+  "voice": "am_onyx",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "tension",
+  "sources": [
+    "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe",
+    "https://www.cisa.gov/secure-our-world"
+  ],
+  "lines": [
+    {
+      "text": "What actually happens when you join free airport Wi-Fi?",
+      "caps": "FREE AIRPORT *WI-FI | IS IT *SAFE?"
+    },
+    {
+      "text": "Without encryption, every packet passes through a shared router,",
+      "caps": "SHARED *ROUTER | NO *SHIELD"
+    },
+    {
+      "text": "where an attacker on the same network can intercept your session.",
+      "caps": "ATTACKER CAN *INTERCEPT | YOUR *SESSION"
+    },
+    {
+      "text": "Turning on HTTPS and a trusted VPN locks your traffic down,",
+      "caps": "*HTTPS AND *VPN | LOCK *TRAFFIC"
+    },
+    {
+      "text": "so outsiders only see unreadable scrambled noise.",
+      "caps": "ONLY *SCRAMBLED | UNREADABLE *NOISE"
+    }
+  ]
+}

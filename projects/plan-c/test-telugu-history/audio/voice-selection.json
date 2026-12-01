@@ -1,0 +1,6 @@
+{
+  "approved": true,
+  "voice_id": "te-IN-MohanNeural",
+  "speed": 1.0,
+  "provider": "kokoro-onnx"
+}

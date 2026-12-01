@@ -1,0 +1,12 @@
+{
+  "os": "windows-11",
+  "cpu": "AMD Ryzen 7",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "vram_mb": 8188,
+  "ram_gb": 16,
+  "webgl_hardware_accel": true,
+  "software_gl": false,
+  "whisper_device": "cpu",
+  "whisper_compute_type": "int8",
+  "max_parallel_renders": 1
+}

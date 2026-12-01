@@ -1,0 +1,13 @@
+{
+  "published": [],
+  "ready_for_manual_upload": [
+    {
+      "project": "mux-switch-fps-v2",
+      "plan": "plan-a",
+      "title": "The MUX Switch Mistake Costing Gaming Laptops 15% FPS",
+      "path": "output/mux-switch-fps-v2/final-video.mp4",
+      "duration_s": 35.25,
+      "created_at": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "One Graphics Setting That Cuts Your FPS in Half",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "https://www.nvidia.com/en-us/geforce/guides/"
+  ],
+  "lines": [
+    {
+      "text": "One graphics setting can quietly cut your frame rate in half.",
+      "caps": "ONE *SETTING | CUTS *FPS IN HALF"
+    },
+    {
+      "text": "Volumetric fog on ultra forces your GPU to ray-march every light shaft,",
+      "caps": "*ULTRA FOG | OVERLOADS *GPU"
+    },
+    {
+      "text": "causing ugly frame-time spikes right in the middle of a fight.",
+      "caps": "FRAME-TIME *SPIKES | MID *FIGHT"
+    },
+    {
+      "text": "Dropping just volumetric fog to medium looks almost identical,",
+      "caps": "SET TO *MEDIUM | LOOKS *IDENTICAL"
+    },
+    {
+      "text": "and instantly boosts smooth performance by forty percent.",
+      "caps": "INSTANT *BOOST | FORTY *PERCENT"
+    }
+  ]
+}

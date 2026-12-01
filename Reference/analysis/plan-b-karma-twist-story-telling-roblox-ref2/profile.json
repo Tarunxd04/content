@@ -1,0 +1,262 @@
+{
+  "slug": "plan-b-karma-twist-story-telling-roblox-ref2",
+  "source_file": "Reference/plan-b/karma-twist/Story telling roblox ref2.mp4",
+  "filename": "Story telling roblox ref2.mp4",
+  "sha256": "d11c4d2088decca5ae5477655d69f0e53dc65e54b0134de8570d75fb807ccef6",
+  "plan": "plan-b",
+  "category": "karma-twist",
+  "technical": {
+    "duration_s": 57.211,
+    "size_bytes": 6524451,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 44100
+  },
+  "editing_rhythm": {
+    "scene_count": 48,
+    "scene_timestamps_s": [
+      0.0,
+      1.5,
+      2.867,
+      4.333,
+      5.5,
+      6.7,
+      8.967,
+      10.233,
+      11.933,
+      12.7,
+      13.667,
+      14.333,
+      15.633,
+      16.467,
+      17.6,
+      18.533,
+      19.8,
+      21.633,
+      22.8,
+      23.867,
+      25.133,
+      26.4,
+      27.3,
+      28.4,
+      29.833,
+      30.667,
+      31.533,
+      32.633,
+      33.467,
+      34.3,
+      35.267,
+      36.167,
+      38.067,
+      39.467,
+      40.467,
+      41.9,
+      43.467,
+      44.633,
+      45.6,
+      46.767,
+      47.9,
+      49.2,
+      49.967,
+      51.3,
+      54.133,
+      54.767,
+      55.4,
+      55.833
+    ],
+    "shot_durations_s": [
+      1.5,
+      1.37,
+      1.47,
+      1.17,
+      1.2,
+      2.27,
+      1.27,
+      1.7,
+      0.77,
+      0.97,
+      0.67,
+      1.3,
+      0.83,
+      1.13,
+      0.93,
+      1.27,
+      1.83,
+      1.17,
+      1.07,
+      1.27,
+      1.27,
+      0.9,
+      1.1,
+      1.43,
+      0.83,
+      0.87,
+      1.1,
+      0.83,
+      0.83,
+      0.97,
+      0.9,
+      1.9,
+      1.4,
+      1.0,
+      1.43,
+      1.57,
+      1.17,
+      0.97,
+      1.17,
+      1.13,
+      1.3,
+      0.77,
+      1.33,
+      2.83,
+      0.63,
+      0.63,
+      0.43,
+      1.38
+    ],
+    "avg_shot_duration_s": 1.19
+  },
+  "visual": {
+    "sampled_frame_count": 16,
+    "sample_step_s": 3.58,
+    "mean_luma_0_255": 102.8,
+    "dominant_palette_approx": [
+      "#101010",
+      "#505050",
+      "#707070",
+      "#D0D0D0",
+      "#909090",
+      "#707050"
+    ],
+    "contact_sheet": "Reference/analysis/plan-b-karma-twist-story-telling-roblox-ref2/contact-sheet.jpg"
+  },
+  "audio": {
+    "mean_volume_db": -16.5,
+    "max_volume_db": -1.9,
+    "transcript": {
+      "available": true,
+      "model": "faster-whisper small.en",
+      "text": "I was in the hospital 10 minutes away from giving my boss my kidney when his email landed on my phone. It was meant for the office manager. He sent it to me by mistake. Fire him Monday. He'll be useless for six weeks anyway and cancel his health insurance. Three months earlier, his kidneys failed. He needed a new one. His family got tested. Nobody matched. So the whole office got tested. Only I matched. He cried in my cubicle. So I said yes. He made me use my vacation days for the blood tests. Don't expect a raise. Everyone here is replaceable. He told the whole office I was doing it for a promotion. Look at him. He'd sell a lung for a parking spot. Nobody would sit with me at lunch after that. I walked into his room and held up my phone. He didn't even blink. So you signed the form. Nurse, get him ready. You fired me. I fired an employee. I'm keeping the kidney. Walk out and you'll never work in this city again. The doctor came in with a clipboard. We're ready for you both. Doctor, can I still say no? Until you're asleep, it's your kidney. I took the form off his clipboard and tore it in half. The room went dead quiet. His heart monitor sped up. Wait, I'll double your pay. I'll give you my office. Please, you're the only match. You said everyone here is replaceable. So replace me, b-",
+      "segments": [
+        {
+          "s": 0.0,
+          "e": 4.16,
+          "text": "I was in the hospital 10 minutes away from giving my boss my kidney when his email landed on my phone."
+        },
+        {
+          "s": 4.36,
+          "e": 6.46,
+          "text": "It was meant for the office manager. He sent it to me by mistake."
+        },
+        {
+          "s": 6.84,
+          "e": 10.0,
+          "text": "Fire him Monday. He'll be useless for six weeks anyway and cancel his health insurance."
+        },
+        {
+          "s": 10.22,
+          "e": 14.14,
+          "text": "Three months earlier, his kidneys failed. He needed a new one. His family got tested. Nobody matched."
+        },
+        {
+          "s": 14.32,
+          "e": 18.3,
+          "text": "So the whole office got tested. Only I matched. He cried in my cubicle. So I said yes."
+        },
+        {
+          "s": 18.5,
+          "e": 20.4,
+          "text": "He made me use my vacation days for the blood tests."
+        },
+        {
+          "s": 20.66,
+          "e": 22.64,
+          "text": "Don't expect a raise. Everyone here is replaceable."
+        },
+        {
+          "s": 22.78,
+          "e": 24.8,
+          "text": "He told the whole office I was doing it for a promotion."
+        },
+        {
+          "s": 25.06,
+          "e": 27.1,
+          "text": "Look at him. He'd sell a lung for a parking spot."
+        },
+        {
+          "s": 27.26,
+          "e": 28.74,
+          "text": "Nobody would sit with me at lunch after that."
+        },
+        {
+          "s": 28.74,
+          "e": 31.3,
+          "text": "I walked into his room and held up my phone. He didn't even blink."
+        },
+        {
+          "s": 31.54,
+          "e": 33.24,
+          "text": "So you signed the form. Nurse, get him ready."
+        },
+        {
+          "s": 33.44,
+          "e": 34.12,
+          "text": "You fired me."
+        },
+        {
+          "s": 34.28,
+          "e": 34.96,
+          "text": "I fired an employee."
+        },
+        {
+          "s": 35.22,
+          "e": 37.86,
+          "text": "I'm keeping the kidney. Walk out and you'll never work in this city again."
+        },
+        {
+          "s": 38.02,
+          "e": 39.14,
+          "text": "The doctor came in with a clipboard."
+        },
+        {
+          "s": 39.44,
+          "e": 40.22,
+          "text": "We're ready for you both."
+        },
+        {
+          "s": 40.48,
+          "e": 41.72,
+          "text": "Doctor, can I still say no?"
+        },
+        {
+          "s": 41.86,
+          "e": 43.2,
+          "text": "Until you're asleep, it's your kidney."
+        },
+        {
+          "s": 43.42,
+          "e": 45.36,
+          "text": "I took the form off his clipboard and tore it in half."
+        },
+        {
+          "s": 45.6,
+          "e": 47.76,
+          "text": "The room went dead quiet. His heart monitor sped up."
+        },
+        {
+          "s": 47.92,
+          "e": 51.08,
+          "text": "Wait, I'll double your pay. I'll give you my office. Please, you're the only match."
+        },
+        {
+          "s": 51.26,
+          "e": 53.78,
+          "text": "You said everyone here is replaceable. So replace me, b-"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "plan-b-emotional-stories-story-telling-roblox-method-ref4",
+  "source_file": "Reference/plan-b/emotional-stories/Story telling roblox method ref4.mp4",
+  "filename": "Story telling roblox method ref4.mp4",
+  "sha256": "f77f1301b3a942088f03877078608dec75d950ba963e2902e1ab0163d846aa9e",
+  "plan": "plan-b",
+  "category": "emotional-stories",
+  "technical": {
+    "duration_s": 43.629,
+    "size_bytes": 4948671,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 44100
+  },
+  "editing_rhythm": {
+    "scene_count": 17,
+    "scene_timestamps_s": [
+      0.0,
+      1.7,
+      3.633,
+      6.6,
+      9.533,
+      12.1,
+      14.8,
+      17.1,
+      19.267,
+      21.8,
+      24.167,
+      27.867,
+      30.667,
+      33.3,
+      35.467,
+      37.333,
+      39.0
+    ],
+    "shot_durations_s": [
+      1.7,
+      1.93,
+      2.97,
+      2.93,
+      2.57,
+      2.7,
+      2.3,
+      2.17,
+      2.53,
+      2.37,
+      3.7,
+      2.8,
+      2.63,
+      2.17,
+      1.87,
+      1.67,
+      4.63
+    ],
+    "avg_shot_duration_s": 2.57
+  },
+  "visual": {
+    "sampled_frame_count": 16,
+    "sample_step_s": 2.73,
+    "mean_luma_0_255": 116.5,
+    "dominant_palette_approx": [
+      "#301010",
+      "#D0D0D0",
+      "#B0B0B0",
+      "#101010",
+      "#503010",
+      "#503030"
+    ],
+    "contact_sheet": "Reference/analysis/plan-b-emotional-stories-story-telling-roblox-method-ref4/contact-sheet.jpg"
+  },
+  "audio": {
+    "mean_volume_db": -14.9,
+    "max_volume_db": -3.5,
+    "transcript": {
+      "available": true,
+      "model": "faster-whisper small.en",
+      "text": "It's December 1st, and before this year officially ends, I just want to remind you of something you probably haven't heard enough. You made it through days you didn't think you would survive. You carried quiet battles nobody even knew about, and somehow you still kept a kind heart through all of it. Maybe this year didn't go the way you planned. Maybe you lost people you thought would stay, or had to start over when you were already exhausted. None of that takes away from who you are. You are worthy of the same love and patience you keep giving to everyone else. You are worthy of peace, of being chosen, and of good things happening to you without a catch. And even if nobody told you this year, you are the best thing that happened to the people who truly get to know you. Take a deep breath. You did really good this year.",
+      "segments": [
+        {
+          "s": 0.0,
+          "e": 3.02,
+          "text": "It's December 1st, and before this year officially ends,"
+        },
+        {
+          "s": 3.64,
+          "e": 6.16,
+          "text": "I just want to remind you of something you probably haven't heard enough."
+        },
+        {
+          "s": 6.76,
+          "e": 8.9,
+          "text": "You made it through days you didn't think you would survive."
+        },
+        {
+          "s": 9.64,
+          "e": 11.66,
+          "text": "You carried quiet battles nobody even knew about,"
+        },
+        {
+          "s": 12.14,
+          "e": 14.4,
+          "text": "and somehow you still kept a kind heart through all of it."
+        },
+        {
+          "s": 15.02,
+          "e": 16.6,
+          "text": "Maybe this year didn't go the way you planned."
+        },
+        {
+          "s": 17.24,
+          "e": 18.94,
+          "text": "Maybe you lost people you thought would stay,"
+        },
+        {
+          "s": 19.28,
+          "e": 21.18,
+          "text": "or had to start over when you were already exhausted."
+        },
+        {
+          "s": 22.16,
+          "e": 23.78,
+          "text": "None of that takes away from who you are."
+        },
+        {
+          "s": 24.24,
+          "e": 27.5,
+          "text": "You are worthy of the same love and patience you keep giving to everyone else."
+        },
+        {
+          "s": 27.5,
+          "e": 30.26,
+          "text": "You are worthy of peace, of being chosen,"
+        },
+        {
+          "s": 30.82,
+          "e": 32.86,
+          "text": "and of good things happening to you without a catch."
+        },
+        {
+          "s": 33.5,
+          "e": 35.0,
+          "text": "And even if nobody told you this year,"
+        },
+        {
+          "s": 35.48,
+          "e": 38.66,
+          "text": "you are the best thing that happened to the people who truly get to know you."
+        },
+        {
+          "s": 39.18,
+          "e": 41.86,
+          "text": "Take a deep breath. You did really good this year."
+        }
+      ]
+    }
+  }
+}

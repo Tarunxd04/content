@@ -1,0 +1,55 @@
+{
+ "duration": 38.989,
+ "voice": "af_heart",
+ "speed": 1.02,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Most people think the internet flies through satellites in space,",
+   "start": 0.4,
+   "end": 3.81
+  },
+  {
+   "i": 1,
+   "text": "when over ninety-nine percent of global data actually races along the ocean floor.",
+   "start": 4.27,
+   "end": 9.193
+  },
+  {
+   "i": 2,
+   "text": "In deep water, each undersea cable is barely as wide as a garden hose,",
+   "start": 9.473,
+   "end": 13.853
+  },
+  {
+   "i": 3,
+   "text": "yet inside its copper layer and steel armor sit hair-thin strands of pure glass.",
+   "start": 14.313,
+   "end": 19.187
+  },
+  {
+   "i": 4,
+   "text": "Every message you send turns into pulses of laser light",
+   "start": 19.466,
+   "end": 22.517
+  },
+  {
+   "i": 5,
+   "text": "bouncing down those fibers across entire oceans at near light speed.",
+   "start": 22.966,
+   "end": 27.303
+  },
+  {
+   "i": 6,
+   "text": "And even though ship anchors and fishing trawlers snap around two hundred cables every year,",
+   "start": 27.583,
+   "end": 32.613
+  },
+  {
+   "i": 7,
+   "text": "automated switches instantly reroute your data around the planet before you ever notice.",
+   "start": 33.123,
+   "end": 37.809
+  }
+ ]
+}

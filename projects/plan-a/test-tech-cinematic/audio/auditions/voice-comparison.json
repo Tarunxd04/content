@@ -1,0 +1,57 @@
+{
+  "sample_text": "Almost every message you send crosses an ocean through a cable as thin as a garden hose. Inside its steel armor, hair-thin glass fibers guide pulses of laser light, linking continents directly to data centers at near light speed.",
+  "auditions": [
+    {
+      "slot": 1,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-a/test-tech-cinematic/audio/auditions/voice-01.wav",
+      "voice_id": "am_michael",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 15.84,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Steady, authoritative explainer",
+      "tone": "Clear & neutral",
+      "speed": 1.02
+    },
+    {
+      "slot": 2,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-a/test-tech-cinematic/audio/auditions/voice-02.wav",
+      "voice_id": "am_puck",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 13.41,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Energetic, engaging storyteller",
+      "tone": "Upbeat & dynamic",
+      "speed": 1.05
+    },
+    {
+      "slot": 3,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-a/test-tech-cinematic/audio/auditions/voice-03.wav",
+      "voice_id": "af_heart",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 14.4,
+      "gender": "Female",
+      "accent": "US",
+      "style": "Warm, conversational narrator",
+      "tone": "Friendly & clear",
+      "speed": 1.02
+    },
+    {
+      "slot": 4,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-a/test-tech-cinematic/audio/auditions/voice-04.wav",
+      "voice_id": "am_onyx",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 13.0,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Deep, measured documentary",
+      "tone": "Low & suspenseful",
+      "speed": 0.98
+    }
+  ]
+}

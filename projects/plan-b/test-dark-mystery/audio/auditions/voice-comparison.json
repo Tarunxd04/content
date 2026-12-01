@@ -1,0 +1,57 @@
+{
+  "sample_text": "Every resident on Floor One knew the rule about the red stairwell. When the siren echoed at midnight, the guards marched in silence, and I realized the door had been left unlocked from the inside.",
+  "auditions": [
+    {
+      "slot": 1,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-b/test-dark-mystery/audio/auditions/voice-01.wav",
+      "voice_id": "am_onyx",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 10.31,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Deep, measured documentary",
+      "tone": "Low & suspenseful",
+      "speed": 0.98
+    },
+    {
+      "slot": 2,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-b/test-dark-mystery/audio/auditions/voice-02.wav",
+      "voice_id": "af_heart",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 11.29,
+      "gender": "Female",
+      "accent": "US",
+      "style": "Warm, conversational narrator",
+      "tone": "Friendly & clear",
+      "speed": 1.02
+    },
+    {
+      "slot": 3,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-b/test-dark-mystery/audio/auditions/voice-03.wav",
+      "voice_id": "af_bella",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 11.67,
+      "gender": "Female",
+      "accent": "US",
+      "style": "Bright, expressive storyteller",
+      "tone": "Lively & emotional",
+      "speed": 1.04
+    },
+    {
+      "slot": 4,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-b/test-dark-mystery/audio/auditions/voice-04.wav",
+      "voice_id": "bm_george",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 12.48,
+      "gender": "Male",
+      "accent": "UK",
+      "style": "Classic documentary narrator",
+      "tone": "Calm & formal",
+      "speed": 0.98
+    }
+  ]
+}

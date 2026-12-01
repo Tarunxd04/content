@@ -1,0 +1,17 @@
+{
+  "approved": [
+    {
+      "id": "progressive-word-by-word-v1",
+      "type": "subtitle",
+      "spec": "Inter 52px weight 600, natural case, #F5F5F5 + #38BDF8, 3-6 words, max 2 lines, subtle shadow, no thick outline",
+      "approved_on": "2026-12-01"
+    },
+    {
+      "id": "hybrid-broll-frosted-glass",
+      "type": "visual",
+      "plan": "plan-a",
+      "spec": "Real licensed hardware B-roll + Ken Burns + dark frosted-glass signal flow & authentic UI mockups",
+      "approved_on": "2026-12-01"
+    }
+  ]
+}

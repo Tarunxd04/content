@@ -1,0 +1,16 @@
+{
+  "note": "Recommendations only. User must explicitly audition and approve voice(s) for EVERY new video project.",
+  "plan_a_recommended": ["am_michael", "am_puck", "af_heart", "am_onyx"],
+  "plan_b_recommended": ["am_onyx", "am_fenrir", "af_heart", "af_bella", "bm_george"],
+  "plan_c_recommended": ["te-IN-MohanNeural", "te-IN-ShrutiNeural"],
+  "history": [
+    {
+      "project": "mux-switch-fps-v2",
+      "plan": "plan-a",
+      "selected_voice": "am_puck",
+      "speed": 1.05,
+      "provider": "kokoro-onnx",
+      "approved_at": "2026-12-01"
+    }
+  ]
+}

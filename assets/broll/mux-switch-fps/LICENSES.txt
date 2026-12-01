@@ -1,0 +1,4 @@
+motherboard.jpg | File:Computer Motherboard Closeup.jpg | CC0 | https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Computer_Motherboard_Closeup.jpg/1920px-Computer_Motherboard_Closeup.jpg
+gpu.jpg | File:GPU macro.JPG | CC BY-SA 3.0 | https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/GPU_macro.JPG/1920px-GPU_macro.JPG
+gaming-pc.jpg | File:Gaming PC (Unsplash).jpg | CC0 | https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Gaming_PC_%28Unsplash%29.jpg/1920px-Gaming_PC_%28Unsplash%29.jpg
+laptop.jpg | File:Gaming computers (1).jpg | CC BY 2.0 | https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gaming_computers_%281%29.jpg/1920px-Gaming_computers_%281%29.jpg

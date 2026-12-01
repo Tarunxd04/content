@@ -1,0 +1,24 @@
+{
+  "title": "The Unread Email That Changed Everything",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "tension",
+  "sources": ["Original fiction — Plan B2 Karma Twist"],
+  "lines": [
+    {
+      "text": "My boss smiled and promised my promotion was locked in for Monday.",
+      "caps": "promised my *promotion | for *Monday."
+    },
+    {
+      "text": "Five minutes later, he accidentally copied me on an email to HR,",
+      "caps": "copied me | on an *email to HR,"
+    },
+    {
+      "text": "asking them to replace me before the weekend ended.",
+      "caps": "to *replace me | before *weekend"
+    }
+  ]
+}

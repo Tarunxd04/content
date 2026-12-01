@@ -1,0 +1,26 @@
+# Auto-detect text files and normalize on commit without spurious Windows warnings
+* text=auto
+
+# Shell scripts & extensionless Unix scripts MUST preserve LF line endings
+*.sh text eol=lf
+scripts/py text eol=lf
+
+# Windows scripts
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary assets (never perform EOL conversion)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.mp4 binary
+*.wav binary
+*.hdr binary

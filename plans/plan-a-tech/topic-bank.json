@@ -1,0 +1,7 @@
+{
+  "topics": [
+    { "id": "a1", "title": "The MUX Switch Mistake Costing Gaming Laptops 15% FPS", "status": "completed", "project": "mux-switch-fps-v2" },
+    { "id": "a2", "title": "How Undersea Fiber-Optic Cables Carry 99% of the Internet", "status": "completed", "project": "subsea-fiber-cables" },
+    { "id": "a3", "title": "How an SSD Stores Terabytes Inside Microscopic Charge Traps", "status": "available", "style": "tech-cinematic-3d" }
+  ]
+}

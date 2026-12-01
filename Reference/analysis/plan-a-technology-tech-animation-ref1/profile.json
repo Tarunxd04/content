@@ -1,0 +1,58 @@
+{
+  "slug": "plan-a-technology-tech-animation-ref1",
+  "source_file": "Reference/plan-a/technology/Tech Animation ref1.mp4",
+  "filename": "Tech Animation ref1.mp4",
+  "sha256": "95fa69347dfa1f0058bbb08135c968e5b2a22c01f7228ae4acf8e861cbebc6e9",
+  "plan": "plan-a",
+  "category": "technology",
+  "technical": {
+    "duration_s": 100.075,
+    "size_bytes": 13336111,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 44100
+  },
+  "editing_rhythm": {
+    "scene_count": 4,
+    "scene_timestamps_s": [
+      0.0,
+      37.933,
+      95.067,
+      96.867
+    ],
+    "shot_durations_s": [
+      37.93,
+      57.13,
+      1.8,
+      3.21
+    ],
+    "avg_shot_duration_s": 25.02
+  },
+  "visual": {
+    "sampled_frame_count": 16,
+    "sample_step_s": 6.25,
+    "mean_luma_0_255": 112.2,
+    "dominant_palette_approx": [
+      "#101010",
+      "#305070",
+      "#F0F0F0",
+      "#B0B0B0",
+      "#707090",
+      "#3070B0"
+    ],
+    "contact_sheet": "Reference/analysis/plan-a-technology-tech-animation-ref1/contact-sheet.jpg"
+  },
+  "audio": {
+    "mean_volume_db": -16.7,
+    "max_volume_db": -1.4,
+    "transcript": {
+      "available": false,
+      "text": "",
+      "segments": [],
+      "note": "Transcription failed: DLL load failed while importing _ext: An Application Control policy has blocked this file."
+    }
+  }
+}

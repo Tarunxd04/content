@@ -1,0 +1,24 @@
+{
+  "title": "Floor Zero — Never Open the Stairwell Door",
+  "voice": "am_onyx",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.32,
+  "music": "tension",
+  "sources": ["Original fiction — Plan B1 Dark Mystery"],
+  "lines": [
+    {
+      "text": "Every resident on Floor One knew the rule about the red stairwell.",
+      "caps": "knew the *rule | about the *red stairwell."
+    },
+    {
+      "text": "When the siren echoed at midnight, the guards marched in silence,",
+      "caps": "guards *marched | in *silence,"
+    },
+    {
+      "text": "and I realized the door had been left unlocked from the inside.",
+      "caps": "left *unlocked | from the *inside."
+    }
+  ]
+}

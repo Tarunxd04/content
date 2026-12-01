@@ -1,0 +1,24 @@
+{
+  "title": "The City Where Altitude Equals Wealth",
+  "voice": "am_puck",
+  "speed": 1.04,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "sources": ["Original fiction — Plan B3 Fictional World"],
+  "lines": [
+    {
+      "text": "In Skyward City, your bank balance decides which floor you live on.",
+      "caps": "your *bank balance | decides your *floor."
+    },
+    {
+      "text": "Billionaires breathe clean air above the clouds on Floor Two Hundred,",
+      "caps": "above the *clouds | on *Floor Two Hundred,"
+    },
+    {
+      "text": "while everyone else lives in the shadow of the towers below.",
+      "caps": "in the *shadow | of the *towers below."
+    }
+  ]
+}

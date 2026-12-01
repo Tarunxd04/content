@@ -1,0 +1,27 @@
+{
+  "mode": "progressive_word_by_word",
+  "font_family": "Inter",
+  "fallback_font": "Plus Jakarta Sans",
+  "font_size_px": 52,
+  "font_weight": 600,
+  "case": "natural",
+  "primary_color": "#F5F5F5",
+  "accent_color": "#38BDF8",
+  "alt_accent_color": "#FBBF24",
+  "words_per_group": [3, 6],
+  "max_lines": 2,
+  "y_position": 1430,
+  "max_width_px": 840,
+  "pause_clear_threshold_s": 0.22,
+  "word_fade_in_s": 0.06,
+  "shadow": {
+    "color": "rgba(0, 0, 0, 0.78)",
+    "blur": 12,
+    "offset_y": 3
+  },
+  "plan_presets": {
+    "plan-a": { "accent_color": "#38BDF8", "font_size_px": 52, "y_position": 1430 },
+    "plan-b": { "accent_color": "#FBBF24", "font_size_px": 52, "y_position": 1440 },
+    "plan-c": { "accent_color": "#F59E0B", "font_size_px": 50, "y_position": 1440, "script_mode": "roman_telugu_or_telugu" }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "workspace_root": ".",
+  "projects_root": "projects",
+  "legacy_projects_root": "~/faceless-shorts",
+  "output_root": "output",
+  "reference_root": "Reference",
+  "assets_root": "assets",
+  "mandatory_voice_approval": true,
+  "mandatory_preview_approval": true,
+  "auto_publish": false,
+  "plans": {
+    "plan-a": {
+      "name": "Plan A — Technology, AI, Hardware & Gaming",
+      "dir": "plans/plan-a-tech",
+      "language": "en",
+      "default_style": "tech-cinematic-3d"
+    },
+    "plan-b": {
+      "name": "Plan B — Cinematic Fictional & Emotional Storytelling",
+      "dir": "plans/plan-b-stories",
+      "language": "en",
+      "default_style": "roblox-dark-mystery"
+    },
+    "plan-c": {
+      "name": "Plan C — Telugu Historical Storytelling",
+      "dir": "plans/plan-c-telugu-history",
+      "language": "te",
+      "default_style": "telugu-history-illustrated"
+    }
+  }
+}

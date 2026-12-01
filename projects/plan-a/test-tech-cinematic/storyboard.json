@@ -1,0 +1,51 @@
+{
+  "title": "How Undersea Fiber Cables Carry the Internet",
+  "plan": "plan-a",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_s": 0.4,
+      "end_s": 6.092,
+      "narration": "Almost every message you send crosses an ocean through a cable as thin as a garden hose.",
+      "visual_method": "tech-cinematic-3d",
+      "visual_description": "Scene matched to narration",
+      "assets_required": [],
+      "animation_requirements": "Smooth push-in + reveal on keyword",
+      "camera_direction": "Slow push-in",
+      "lighting": "Plan default",
+      "transition": "cross_dissolve",
+      "subtitle_placement": "lower_center_safe_zone (y=1430)",
+      "audio_cues": []
+    },
+    {
+      "scene_id": "S02",
+      "start_s": 6.372,
+      "end_s": 11.642,
+      "narration": "Inside its steel armor, hair-thin glass fibers guide pulses of laser light,",
+      "visual_method": "tech-cinematic-3d",
+      "visual_description": "Scene matched to narration",
+      "assets_required": [],
+      "animation_requirements": "Smooth push-in + reveal on keyword",
+      "camera_direction": "Slow push-in",
+      "lighting": "Plan default",
+      "transition": "cross_dissolve",
+      "subtitle_placement": "lower_center_safe_zone (y=1430)",
+      "audio_cues": []
+    },
+    {
+      "scene_id": "S03",
+      "start_s": 12.262,
+      "end_s": 16.029,
+      "narration": "linking continents directly to data centers at near light speed.",
+      "visual_method": "tech-cinematic-3d",
+      "visual_description": "Scene matched to narration",
+      "assets_required": [],
+      "animation_requirements": "Smooth push-in + reveal on keyword",
+      "camera_direction": "Slow push-in",
+      "lighting": "Plan default",
+      "transition": "cross_dissolve",
+      "subtitle_placement": "lower_center_safe_zone (y=1430)",
+      "audio_cues": []
+    }
+  ]
+}

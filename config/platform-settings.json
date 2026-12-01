@@ -1,0 +1,14 @@
+{
+  "platforms": ["youtube_shorts", "instagram_reels"],
+  "safe_zone": {
+    "top_px": 220,
+    "bottom_px": 360,
+    "left_px": 64,
+    "right_px": 150,
+    "content_y_min": 240,
+    "content_y_max": 1240,
+    "subtitle_y": 1430
+  },
+  "max_duration_s": 60,
+  "recommended_duration_s": [30, 50]
+}

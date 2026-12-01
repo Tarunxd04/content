@@ -1,0 +1,130 @@
+# ==============================================================================
+# Faceless Shorts — GitHub Ignore Rules
+# Preserves source code, styles, plans, skills, configs, tests, licenses,
+# reference analysis profiles, and lightweight editable project files.
+# Excludes generated media, large downloadable assets, models, venvs, & secrets.
+# ==============================================================================
+
+# --- 1. Generated Outputs & Final Deliverables ---
+output/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# --- 2. Reference Videos & Heavy Extracted Analysis Media ---
+Reference/**/*.mp4
+Reference/**/*.mov
+Reference/**/*.mkv
+Reference/**/*.avi
+Reference/**/audio.wav
+Reference/**/frames/
+Reference/**/contact-sheet.jpg
+Reference/**/still-*.jpg
+
+# --- 3. Voiceover Audio, Auditions & Audio Media ---
+projects/**/audio/**/*.wav
+projects/**/audio/**/*.mp3
+projects/**/data/mix.wav
+projects/**/data/narration.wav
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+
+# --- 4. Previews, Screenshots & Intermediate Render Artifacts ---
+projects/**/previews/
+projects/**/review/
+projects/**/frames/
+projects/**/renders/
+projects/**/tmp/
+**/contact-sheet.jpg
+**/still-*.jpg
+
+# --- 5. Temporary Blender Files & Backups ---
+*.blend
+*.blend1
+*.blend2
+*.bphys
+blender_tmp/
+
+# --- 6. Large Downloadable 3D Models, Textures, HDRIs & B-roll Media ---
+# (Preserve assets/LICENSES/, assets/broll/**/LICENSES.txt, and assets/fonts/)
+assets/textures/
+assets/hdri/
+assets/models/
+assets/broll/**/*.jpg
+assets/broll/**/*.jpeg
+assets/broll/**/*.png
+assets/broll/**/*.webp
+assets/broll/**/*.gif
+*.hdr
+*.exr
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.mtl
+
+# --- 7. Python & Node.js Environments / Dependencies ---
+.venv/
+venv/
+env/
+.faceless-shorts/
+node_modules/
+.npm/
+.pnpm-store/
+
+# --- 8. Downloaded TTS & Whisper Models ---
+models/
+.huggingface/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.gguf
+
+# --- 9. Caches, Bytecode & Temporary Logs ---
+cache/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.tmp
+*.part
+
+# --- 10. Credentials, API Keys, Tokens & Sensitive Environment Files ---
+.env
+.env.*
+!.env.example
+.secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
+*token*.json
+
+# --- 11. Private Analytics & Sensitive Personal Data ---
+analytics/
+private/
+*.local.json
+
+# --- 12. Operating System & Editor Temporary Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~

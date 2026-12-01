@@ -1,0 +1,7 @@
+{
+  "plan": "plan-a",
+  "category": "gaming",
+  "status": "pending_user_references",
+  "note": "Do not finalize or lock a permanent gaming editing style until user supplies dedicated gaming reference videos in Reference/plan-a/gaming/.",
+  "placeholder_style": "gaming-intel"
+}

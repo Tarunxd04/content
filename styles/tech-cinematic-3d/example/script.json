@@ -1,0 +1,26 @@
+{
+  "title": "How Undersea Fiber Cables Carry the Internet",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "sources": [
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+  ],
+  "lines": [
+    {
+      "text": "Almost every message you send crosses an ocean through a cable as thin as a garden hose.",
+      "caps": "crosses an *ocean | through a *thin cable"
+    },
+    {
+      "text": "Inside its steel armor, hair-thin glass fibers guide pulses of laser light,",
+      "caps": "*glass fibers | guide *laser light,"
+    },
+    {
+      "text": "linking continents directly to data centers at near light speed.",
+      "caps": "linking *continents | to *data centers"
+    }
+  ]
+}

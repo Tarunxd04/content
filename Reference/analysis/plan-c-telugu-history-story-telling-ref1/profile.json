@@ -1,0 +1,64 @@
+{
+  "slug": "plan-c-telugu-history-story-telling-ref1",
+  "source_file": "Reference/plan-c/telugu-history/Story Telling ref1.mp4",
+  "filename": "Story Telling ref1.mp4",
+  "sha256": "07ecc5625c1bab9a3833a51ba5c2b09f5f7d24d1f15bff41e821ff1dc5fbc453",
+  "plan": "plan-c",
+  "category": "telugu-history",
+  "technical": {
+    "duration_s": 100.516,
+    "size_bytes": 10968692,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 44100
+  },
+  "editing_rhythm": {
+    "scene_count": 7,
+    "scene_timestamps_s": [
+      0.0,
+      3.6,
+      7.5,
+      25.4,
+      55.4,
+      62.0,
+      96.9
+    ],
+    "shot_durations_s": [
+      3.6,
+      3.9,
+      17.9,
+      30.0,
+      6.6,
+      34.9,
+      3.62
+    ],
+    "avg_shot_duration_s": 14.36
+  },
+  "visual": {
+    "sampled_frame_count": 16,
+    "sample_step_s": 6.28,
+    "mean_luma_0_255": 142.7,
+    "dominant_palette_approx": [
+      "#F0F0D0",
+      "#305030",
+      "#F0D0D0",
+      "#D0B0B0",
+      "#F0D0B0",
+      "#D0D0B0"
+    ],
+    "contact_sheet": "Reference/analysis/plan-c-telugu-history-story-telling-ref1/contact-sheet.jpg"
+  },
+  "audio": {
+    "mean_volume_db": -17.0,
+    "max_volume_db": -1.8,
+    "transcript": {
+      "available": false,
+      "text": "",
+      "segments": [],
+      "note": "Language \"te\" skipped for small.en model; requires multilingual Whisper model."
+    }
+  }
+}

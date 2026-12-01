@@ -1,0 +1,25 @@
+{
+ "duration": 12.264,
+ "voice": "am_onyx",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every resident on Floor One knew the rule about the red stairwell.",
+   "start": 0.4,
+   "end": 3.992
+  },
+  {
+   "i": 1,
+   "text": "When the siren echoed at midnight, the guards marched in silence,",
+   "start": 4.312,
+   "end": 7.512
+  },
+  {
+   "i": 2,
+   "text": "and I realized the door had been left unlocked from the inside.",
+   "start": 7.782,
+   "end": 11.044
+  }
+ ]
+}

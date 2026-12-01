@@ -1,0 +1,29 @@
+{
+  "title": "Kakatiya Thousand Pillar Temple (1163 CE)",
+  "voice": "te-IN-MohanNeural",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "https://asi.nic.in/thousand-pillar-temple-hanamkonda/"
+  ],
+  "lines": [
+    {
+      "text": "Warangal lo unna Veyi Sthambala Gudi oka adbhutha charitra.",
+      "tts_text": "వరంగల్ లో ఉన్న వెయ్యి స్తంభాల గుడి ఒక అద్భుత చరిత్ర.",
+      "caps": "*Veyi *Sthambala Gudi | oka adbhutha *charitra."
+    },
+    {
+      "text": "1163 lo Kakatiya Raju Rudradevudu ee devalayanni nirmincharu.",
+      "tts_text": "పదకొండు వందల అరవై మూడు లో కాకతీయ రాజు రుద్రదేవుడు ఈ దేవాలయాన్ని నిర్మించారు.",
+      "caps": "*1163 lo | *Kakatiya Raju nirmincharu."
+    },
+    {
+      "text": "Prathi sthambam meeda unna shilpakala netiki mana charitraku sakshyam.",
+      "tts_text": "ప్రతి స్తంభం మీద ఉన్న శిల్పకళ నేటికీ మన చరిత్రకు సాక్ష్యం.",
+      "caps": "*shilpakala netiki | *charitraku sakshyam."
+    }
+  ]
+}

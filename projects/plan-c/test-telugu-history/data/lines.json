@@ -1,0 +1,24 @@
+{
+ "duration": 16.168,
+ "voice": "te-IN-MohanNeural",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Warangal lo unna Veyi Sthambala Gudi oka adbhutha charitra.",
+   "start": 0.4,
+   "end": 4.336
+  },
+  {
+   "i": 1,
+   "text": "1163 lo Kakatiya Raju Rudradevudu ee devalayanni nirmincharu.",
+   "start": 4.636,
+   "end": 10.468
+  },
+  {
+   "i": 2,
+   "text": "Prathi sthambam meeda unna shilpakala netiki mana charitraku sakshyam.",
+   "start": 10.768,
+   "end": 14.968
+  }
+ ]
+}

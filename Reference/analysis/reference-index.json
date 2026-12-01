@@ -1,0 +1,64 @@
+{
+  "references": [
+    {
+      "filename": "Tech Animation ref1.mp4",
+      "source_file": "Reference/plan-a/technology/Tech Animation ref1.mp4",
+      "sha256": "95fa69347dfa1f0058bbb08135c968e5b2a22c01f7228ae4acf8e861cbebc6e9",
+      "plan": "plan-a",
+      "category": "technology",
+      "status": "analyzed",
+      "profile_path": "Reference/analysis/plan-a-technology-tech-animation-ref1/profile.json",
+      "contact_sheet": "Reference/analysis/plan-a-technology-tech-animation-ref1/contact-sheet.jpg"
+    },
+    {
+      "filename": "Story Telling Roblox Method ref1.mp4",
+      "source_file": "Reference/plan-b/dark-mystery/Story Telling Roblox Method ref1.mp4",
+      "sha256": "6d2add8f6dabe5bf4ab3460eb0e2c8ab7b9e715cbbaf2ac7be40af9394ea30ad",
+      "plan": "plan-b",
+      "category": "dark-mystery",
+      "status": "analyzed",
+      "profile_path": "Reference/analysis/plan-b-dark-mystery-story-telling-roblox-method-ref1/profile.json",
+      "contact_sheet": "Reference/analysis/plan-b-dark-mystery-story-telling-roblox-method-ref1/contact-sheet.jpg"
+    },
+    {
+      "filename": "Story telling roblox method ref4.mp4",
+      "source_file": "Reference/plan-b/emotional-stories/Story telling roblox method ref4.mp4",
+      "sha256": "f77f1301b3a942088f03877078608dec75d950ba963e2902e1ab0163d846aa9e",
+      "plan": "plan-b",
+      "category": "emotional-stories",
+      "status": "analyzed",
+      "profile_path": "Reference/analysis/plan-b-emotional-stories-story-telling-roblox-method-ref4/profile.json",
+      "contact_sheet": "Reference/analysis/plan-b-emotional-stories-story-telling-roblox-method-ref4/contact-sheet.jpg"
+    },
+    {
+      "filename": "Story Telling Roblox nethod ref3.mp4",
+      "source_file": "Reference/plan-b/fictional-world/Story Telling Roblox nethod ref3.mp4",
+      "sha256": "706e36514b27bbf51dd529a5aa638d2d75aae490735563f83eb9246e5f60836c",
+      "plan": "plan-b",
+      "category": "fictional-world",
+      "status": "analyzed",
+      "profile_path": "Reference/analysis/plan-b-fictional-world-story-telling-roblox-nethod-ref3/profile.json",
+      "contact_sheet": "Reference/analysis/plan-b-fictional-world-story-telling-roblox-nethod-ref3/contact-sheet.jpg"
+    },
+    {
+      "filename": "Story telling roblox ref2.mp4",
+      "source_file": "Reference/plan-b/karma-twist/Story telling roblox ref2.mp4",
+      "sha256": "d11c4d2088decca5ae5477655d69f0e53dc65e54b0134de8570d75fb807ccef6",
+      "plan": "plan-b",
+      "category": "karma-twist",
+      "status": "analyzed",
+      "profile_path": "Reference/analysis/plan-b-karma-twist-story-telling-roblox-ref2/profile.json",
+      "contact_sheet": "Reference/analysis/plan-b-karma-twist-story-telling-roblox-ref2/contact-sheet.jpg"
+    },
+    {
+      "filename": "Story Telling ref1.mp4",
+      "source_file": "Reference/plan-c/telugu-history/Story Telling ref1.mp4",
+      "sha256": "07ecc5625c1bab9a3833a51ba5c2b09f5f7d24d1f15bff41e821ff1dc5fbc453",
+      "plan": "plan-c",
+      "category": "telugu-history",
+      "status": "analyzed",
+      "profile_path": "Reference/analysis/plan-c-telugu-history-story-telling-ref1/profile.json",
+      "contact_sheet": "Reference/analysis/plan-c-telugu-history-story-telling-ref1/contact-sheet.jpg"
+    }
+  ]
+}

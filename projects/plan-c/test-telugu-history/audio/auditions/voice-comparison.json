@@ -1,0 +1,30 @@
+{
+  "note": "Note: edge-tts provides 2 distinct Telugu neural voices (MohanNeural, ShrutiNeural).",
+  "sample_text": "Warangal lo unna Veyi Sthambala Gudi oka adbhutha charitra. 1163 lo Kakatiya Raju Rudradevudu ee devalayanni nirmincharu.",
+  "auditions": [
+    {
+      "slot": 1,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-c/test-telugu-history/audio/auditions/voice-01.wav",
+      "provider": "edge-tts (Microsoft Neural Telugu)",
+      "duration_s": 10.46,
+      "voice_id": "te-IN-MohanNeural",
+      "gender": "Male",
+      "accent": "Telugu (India)",
+      "style": "Clear historical narrator",
+      "tone": "Warm & authoritative",
+      "rate": "+0%"
+    },
+    {
+      "slot": 2,
+      "file": "C:/Users/tarun/Content Creation/faceless-shorts/projects/plan-c/test-telugu-history/audio/auditions/voice-02.wav",
+      "provider": "edge-tts (Microsoft Neural Telugu)",
+      "duration_s": 10.37,
+      "voice_id": "te-IN-ShrutiNeural",
+      "gender": "Female",
+      "accent": "Telugu (India)",
+      "style": "Storytelling documentary",
+      "tone": "Expressive & clear",
+      "rate": "+0%"
+    }
+  ]
+}

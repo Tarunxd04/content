@@ -1,0 +1,353 @@
+{
+  "slug": "plan-b-fictional-world-story-telling-roblox-nethod-ref3",
+  "source_file": "Reference/plan-b/fictional-world/Story Telling Roblox nethod ref3.mp4",
+  "filename": "Story Telling Roblox nethod ref3.mp4",
+  "sha256": "706e36514b27bbf51dd529a5aa638d2d75aae490735563f83eb9246e5f60836c",
+  "plan": "plan-b",
+  "category": "fictional-world",
+  "technical": {
+    "duration_s": 119.696,
+    "size_bytes": 29514814,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 44100
+  },
+  "editing_rhythm": {
+    "scene_count": 56,
+    "scene_timestamps_s": [
+      0.0,
+      3.767,
+      6.567,
+      8.467,
+      11.3,
+      12.867,
+      15.033,
+      17.9,
+      19.533,
+      20.233,
+      25.2,
+      27.067,
+      28.933,
+      30.733,
+      36.833,
+      38.5,
+      40.5,
+      42.467,
+      44.3,
+      46.8,
+      48.633,
+      49.733,
+      51.6,
+      54.5,
+      55.867,
+      57.767,
+      59.567,
+      61.333,
+      63.533,
+      65.767,
+      68.633,
+      69.567,
+      70.467,
+      74.1,
+      76.967,
+      78.9,
+      81.467,
+      83.967,
+      88.567,
+      91.933,
+      92.867,
+      95.933,
+      97.733,
+      99.533,
+      101.5,
+      104.233,
+      105.4,
+      106.733,
+      108.233,
+      109.367,
+      111.933,
+      113.133,
+      113.533,
+      114.667,
+      117.133,
+      118.6
+    ],
+    "shot_durations_s": [
+      3.77,
+      2.8,
+      1.9,
+      2.83,
+      1.57,
+      2.17,
+      2.87,
+      1.63,
+      0.7,
+      4.97,
+      1.87,
+      1.87,
+      1.8,
+      6.1,
+      1.67,
+      2.0,
+      1.97,
+      1.83,
+      2.5,
+      1.83,
+      1.1,
+      1.87,
+      2.9,
+      1.37,
+      1.9,
+      1.8,
+      1.77,
+      2.2,
+      2.23,
+      2.87,
+      0.93,
+      0.9,
+      3.63,
+      2.87,
+      1.93,
+      2.57,
+      2.5,
+      4.6,
+      3.37,
+      0.93,
+      3.07,
+      1.8,
+      1.8,
+      1.97,
+      2.73,
+      1.17,
+      1.33,
+      1.5,
+      1.13,
+      2.57,
+      1.2,
+      0.4,
+      1.13,
+      2.47,
+      1.47,
+      1.1
+    ],
+    "avg_shot_duration_s": 2.14
+  },
+  "visual": {
+    "sampled_frame_count": 16,
+    "sample_step_s": 7.48,
+    "mean_luma_0_255": 141.3,
+    "dominant_palette_approx": [
+      "#503030",
+      "#F0F0F0",
+      "#D0F0F0",
+      "#70B0F0",
+      "#D0D0D0",
+      "#90D0F0"
+    ],
+    "contact_sheet": "Reference/analysis/plan-b-fictional-world-story-telling-roblox-nethod-ref3/contact-sheet.jpg"
+  },
+  "audio": {
+    "mean_volume_db": -17.6,
+    "max_volume_db": -1.6,
+    "transcript": {
+      "available": true,
+      "model": "faster-whisper small.en",
+      "text": "In this town, the richer you are, the higher your house is. You see, poor people live all the way down here in tiny wooden houses. People with a little more money live on small towers, maybe 10 floors high. Then you have the rich families. Their houses are hundreds of floors above the ground, with giant pools, basketball courts, and private elevators. But the billionaires? Huh, their houses are so high they literally reach outer space. Some even have swimming pools floating next to the moon. And me? Well, this is my house, a tiny wooden box right next to the garbage dump. Every morning, I watch rich kids take private elevators to school, while I have to climb a broken ladder just to reach the sidewalk. My best friend lives on floor 200. He has his own basketball court, a giant pool, and even a pet dinosaur. Last week, he invited me over, but the security guard took one look at my clothes and kicked me out. Apparently, ground level people aren't allowed above the clouds. But everything changed one morning. I woke up to a massive earthquake. The ground was shaking. People were screaming. And then, boom! A gigantic golden mansion fell straight out of the sky, right into the empty lot next to my house. Golden walls, diamond windows, and a swimming pool bigger than my entire neighborhood. Thousands of people gathered around it, but nobody dared to go inside. Then, I noticed something strange. A little golden key was lying right in front of my door. I picked it up, and suddenly, the mansion's front doors opened. A giant screen turned on, and a robotic voice said, new owner identified. My face appeared on every screen in the city. Even the billionaires in space could see me. Then, the voice said something that made everyone freeze. Warning, the previous owner did not fall. He was pushed. And suddenly, every mansion above the clouds started moving, straight toward me.",
+      "segments": [
+        {
+          "s": 0.0,
+          "e": 3.6,
+          "text": "In this town, the richer you are, the higher your house is."
+        },
+        {
+          "s": 3.8,
+          "e": 7.94,
+          "text": "You see, poor people live all the way down here in tiny wooden houses."
+        },
+        {
+          "s": 8.48,
+          "e": 12.48,
+          "text": "People with a little more money live on small towers, maybe 10 floors high."
+        },
+        {
+          "s": 12.88,
+          "e": 14.64,
+          "text": "Then you have the rich families."
+        },
+        {
+          "s": 15.1,
+          "e": 17.62,
+          "text": "Their houses are hundreds of floors above the ground,"
+        },
+        {
+          "s": 17.92,
+          "e": 21.32,
+          "text": "with giant pools, basketball courts, and private elevators."
+        },
+        {
+          "s": 21.7,
+          "e": 22.42,
+          "text": "But the billionaires?"
+        },
+        {
+          "s": 23.08,
+          "e": 27.06,
+          "text": "Huh, their houses are so high they literally reach outer space."
+        },
+        {
+          "s": 27.06,
+          "e": 30.14,
+          "text": "Some even have swimming pools floating next to the moon."
+        },
+        {
+          "s": 30.7,
+          "e": 31.06,
+          "text": "And me?"
+        },
+        {
+          "s": 31.6,
+          "e": 36.24,
+          "text": "Well, this is my house, a tiny wooden box right next to the garbage dump."
+        },
+        {
+          "s": 36.84,
+          "e": 40.18,
+          "text": "Every morning, I watch rich kids take private elevators to school,"
+        },
+        {
+          "s": 40.42,
+          "e": 43.7,
+          "text": "while I have to climb a broken ladder just to reach the sidewalk."
+        },
+        {
+          "s": 44.3,
+          "e": 46.3,
+          "text": "My best friend lives on floor 200."
+        },
+        {
+          "s": 46.82,
+          "e": 50.92,
+          "text": "He has his own basketball court, a giant pool, and even a pet dinosaur."
+        },
+        {
+          "s": 51.58,
+          "e": 55.88,
+          "text": "Last week, he invited me over, but the security guard took one look at my clothes"
+        },
+        {
+          "s": 55.88,
+          "e": 57.28,
+          "text": "and kicked me out."
+        },
+        {
+          "s": 58.14,
+          "e": 60.58,
+          "text": "Apparently, ground level people aren't allowed above the clouds."
+        },
+        {
+          "s": 61.24,
+          "e": 63.04,
+          "text": "But everything changed one morning."
+        },
+        {
+          "s": 63.44,
+          "e": 65.4,
+          "text": "I woke up to a massive earthquake."
+        },
+        {
+          "s": 65.78,
+          "e": 66.86,
+          "text": "The ground was shaking."
+        },
+        {
+          "s": 67.22,
+          "e": 68.14,
+          "text": "People were screaming."
+        },
+        {
+          "s": 68.62,
+          "e": 69.86,
+          "text": "And then, boom!"
+        },
+        {
+          "s": 70.48,
+          "e": 73.78,
+          "text": "A gigantic golden mansion fell straight out of the sky,"
+        },
+        {
+          "s": 74.06,
+          "e": 76.28,
+          "text": "right into the empty lot next to my house."
+        },
+        {
+          "s": 76.78,
+          "e": 81.5,
+          "text": "Golden walls, diamond windows, and a swimming pool bigger than my entire neighborhood."
+        },
+        {
+          "s": 81.5,
+          "e": 85.74,
+          "text": "Thousands of people gathered around it, but nobody dared to go inside."
+        },
+        {
+          "s": 86.48,
+          "e": 88.02,
+          "text": "Then, I noticed something strange."
+        },
+        {
+          "s": 88.6,
+          "e": 91.44,
+          "text": "A little golden key was lying right in front of my door."
+        },
+        {
+          "s": 91.96,
+          "e": 95.54,
+          "text": "I picked it up, and suddenly, the mansion's front doors opened."
+        },
+        {
+          "s": 95.94,
+          "e": 99.08,
+          "text": "A giant screen turned on, and a robotic voice said,"
+        },
+        {
+          "s": 99.52,
+          "e": 100.9,
+          "text": "new owner identified."
+        },
+        {
+          "s": 101.48,
+          "e": 103.86,
+          "text": "My face appeared on every screen in the city."
+        },
+        {
+          "s": 104.2,
+          "e": 106.36,
+          "text": "Even the billionaires in space could see me."
+        },
+        {
+          "s": 106.7,
+          "e": 109.38,
+          "text": "Then, the voice said something that made everyone freeze."
+        },
+        {
+          "s": 109.94,
+          "e": 112.7,
+          "text": "Warning, the previous owner did not fall."
+        },
+        {
+          "s": 113.16,
+          "e": 114.0,
+          "text": "He was pushed."
+        },
+        {
+          "s": 114.66,
+          "e": 119.2,
+          "text": "And suddenly, every mansion above the clouds started moving, straight toward me."
+        }
+      ]
+    }
+  }
+}

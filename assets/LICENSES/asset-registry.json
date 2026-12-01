@@ -1,0 +1,54 @@
+{
+  "assets": [
+    {
+      "asset": "earth_albedo.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Land_ocean_ice_2048.jpg",
+      "license": "CC BY-SA 3.0",
+      "path": "assets/textures/earth/earth_albedo.jpg",
+      "use_cases": [
+        "globe",
+        "earth"
+      ]
+    },
+    {
+      "asset": "studio_small_09_1k.hdr",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr",
+      "license": "CC0",
+      "path": "assets/hdri/studio_small_09_1k.hdr",
+      "use_cases": [
+        "lighting",
+        "hdri"
+      ]
+    },
+    {
+      "asset": "sand_diff.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_diff_1k.jpg",
+      "license": "CC0",
+      "path": "assets/textures/seabed/sand_diff.jpg",
+      "use_cases": [
+        "seabed",
+        "underwater"
+      ]
+    },
+    {
+      "asset": "sand_nor.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_nor_gl_1k.jpg",
+      "license": "CC0",
+      "path": "assets/textures/seabed/sand_nor.jpg",
+      "use_cases": [
+        "seabed",
+        "underwater"
+      ]
+    },
+    {
+      "asset": "sand_rough.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_rough_1k.jpg",
+      "license": "CC0",
+      "path": "assets/textures/seabed/sand_rough.jpg",
+      "use_cases": [
+        "seabed",
+        "underwater"
+      ]
+    }
+  ]
+}

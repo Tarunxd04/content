@@ -1,0 +1,46 @@
+{
+  "title": "How Undersea Fiber Cables Carry 99% of the Internet",
+  "voice": "af_heart",
+  "speed": 1.02,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "sources": [
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+  ],
+  "lines": [
+    {
+      "text": "Most people think the internet flies through satellites in space,",
+      "caps": "flies through *satellites | in *space,"
+    },
+    {
+      "text": "when over ninety-nine percent of global data actually races along the ocean floor.",
+      "caps": "over *99% | along the *ocean floor."
+    },
+    {
+      "text": "In deep water, each undersea cable is barely as wide as a garden hose,",
+      "caps": "barely as wide | as a *garden hose,"
+    },
+    {
+      "text": "yet inside its copper layer and steel armor sit hair-thin strands of pure glass.",
+      "caps": "*hair-thin strands | of *pure glass."
+    },
+    {
+      "text": "Every message you send turns into pulses of laser light",
+      "caps": "pulses of *laser light"
+    },
+    {
+      "text": "bouncing down those fibers across entire oceans at near light speed.",
+      "caps": "across *oceans | at near *light speed."
+    },
+    {
+      "text": "And even though ship anchors and fishing trawlers snap around two hundred cables every year,",
+      "caps": "snap around *200 cables | every *year,"
+    },
+    {
+      "text": "automated switches instantly reroute your data around the planet before you ever notice.",
+      "caps": "instantly *reroute | around the *planet"
+    }
+  ]
+}

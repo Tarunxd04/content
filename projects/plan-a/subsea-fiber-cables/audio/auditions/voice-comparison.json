@@ -1,0 +1,57 @@
+{
+  "sample_text": "Most people think the internet flies through satellites in space, when over ninety-nine percent of global data actually races along the ocean floor. In deep water, each undersea cable is barely as wide as a garden hose,",
+  "auditions": [
+    {
+      "slot": 1,
+      "file": "projects/plan-a/subsea-fiber-cables/audio/auditions/voice-01.wav",
+      "voice_id": "am_michael",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 15.29,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Steady, authoritative explainer",
+      "tone": "Clear & neutral",
+      "speed": 1.02
+    },
+    {
+      "slot": 2,
+      "file": "projects/plan-a/subsea-fiber-cables/audio/auditions/voice-02.wav",
+      "voice_id": "am_puck",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 12.75,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Energetic, engaging storyteller",
+      "tone": "Upbeat & dynamic",
+      "speed": 1.05
+    },
+    {
+      "slot": 3,
+      "file": "projects/plan-a/subsea-fiber-cables/audio/auditions/voice-03.wav",
+      "voice_id": "af_heart",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 13.79,
+      "gender": "Female",
+      "accent": "US",
+      "style": "Warm, conversational narrator",
+      "tone": "Friendly & clear",
+      "speed": 1.02
+    },
+    {
+      "slot": 4,
+      "file": "projects/plan-a/subsea-fiber-cables/audio/auditions/voice-04.wav",
+      "voice_id": "am_onyx",
+      "model": "kokoro-v1.0.onnx",
+      "provider": "kokoro-onnx (local)",
+      "duration_s": 12.77,
+      "gender": "Male",
+      "accent": "US",
+      "style": "Deep, measured documentary",
+      "tone": "Low & suspenseful",
+      "speed": 0.98
+    }
+  ]
+}

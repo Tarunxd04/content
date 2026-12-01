@@ -1,0 +1,35 @@
+{
+  "title": "Why Local AI Models Are Taking Over",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "https://huggingface.co/blog",
+    "https://ollama.com/library"
+  ],
+  "lines": [
+    {
+      "text": "Why are developers ditching giant cloud APIs for tiny local AI models?",
+      "caps": "DITCHING *CLOUD | FOR *LOCAL AI?"
+    },
+    {
+      "text": "Every cloud request has to travel across the internet,",
+      "caps": "CLOUD *REQUESTS | TRAVEL *FAR"
+    },
+    {
+      "text": "wait in a server queue, and pay per token.",
+      "caps": "WAIT IN *QUEUE | PAY PER *TOKEN"
+    },
+    {
+      "text": "A quantized model runs right on your own laptop GPU,",
+      "caps": "RUNS ON *YOUR | OWN *GPU"
+    },
+    {
+      "text": "delivering instant responses with zero monthly fees.",
+      "caps": "INSTANT *SPEED | ZERO *FEES"
+    }
+  ]
+}

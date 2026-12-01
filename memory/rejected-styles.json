@@ -1,0 +1,19 @@
+{
+  "rejected": [
+    {
+      "id": "oversized-uppercase-captions",
+      "reason": "150px all-caps with thick 30px black border is visually distracting and dominates the screen",
+      "rejected_on": "2026-12-01"
+    },
+    {
+      "id": "isolated-single-word-captions",
+      "reason": "Replacing every individual word without retaining prior words in the group feels jarring; user requires progressive 3-6 word groups",
+      "rejected_on": "2026-12-01"
+    },
+    {
+      "id": "repetitive-basic-3d-primitives",
+      "reason": "Repeating the same basic 3D laptop primitive with artificial neon glow looks generic",
+      "rejected_on": "2026-12-01"
+    }
+  ]
+}
